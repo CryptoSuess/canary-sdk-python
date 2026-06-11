@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "canary-ops-sdk"
+version = "0.1.0"
+description = "The Operating System for AI Security — monitor, secure, and audit every AI agent and LLM application in production."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "CryptoSuess & Txnchi"}]
+keywords = [
+    "canary",
+    "ai-security",
+    "llm",
+    "observability",
+    "telemetry",
+    "ai-firewall",
+    "prompt-injection",
+    "agent-monitoring",
+    "llmops",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://canary-ops.base44.app"
+Repository = "https://github.com/CryptoSuess/canary-sdk-python"
+"Bug Tracker" = "https://github.com/CryptoSuess/canary-sdk-python/issues"
+Changelog = "https://github.com/CryptoSuess/canary-sdk-python/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/canary_ops"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[tool.mypy]
+python_version = "3.8"
+strict = true
+ignore_missing_imports = true
